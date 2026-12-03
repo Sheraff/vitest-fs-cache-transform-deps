@@ -1,0 +1,12 @@
+{
+  "name": "vitest-fs-cache-transform-deps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node scripts/two-runs.js",
+    "control": "node scripts/two-runs.js --no-cache"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}
