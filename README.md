@@ -25,3 +25,5 @@ fs module cache: off
 run 1, helper.js = 'one': passed
 run 2, helper.js = 'two': passed
 ```
+
+Upstream issue: https://github.com/vitest-dev/vitest/issues/12205
